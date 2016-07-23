@@ -34,7 +34,7 @@ If any of these permissions are rejected, the objects will return an error.
 * `client` - The item can force the client to do certain actions like going directly to a place.
 * `limits` - The action can request a change in the limitations placed on it's own script execution.
 * `timeout` - The action can start a timer to run actions at a specific later time.
-* `messenge` - Promise based system for sending messages.
+* `message` - Promise based system for sending messages.
 
 ## Event Bindings for taken inventory items
 
